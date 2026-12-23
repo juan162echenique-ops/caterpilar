@@ -1,0 +1,8 @@
+Forge 1.20.1 + GeckoLib 4.4.9 + Java 17
+
+1. Bajá el MDK de Forge 1.20.1 (files.minecraftforge.net) y descomprimilo.
+2. Borrá su carpeta src y copiá encima todo el contenido de este zip.
+3. En una terminal: gradlew build      (Linux/Mac: ./gradlew build)
+4. El mod queda en build/libs/. Ponelo en mods/ junto con GeckoLib para Forge 1.20.1.
+5. En el juego: huevo de oruga en el creativo, o /summon caterpillarmod:caterpillar
+   (dificultad distinta de Pacífico).
