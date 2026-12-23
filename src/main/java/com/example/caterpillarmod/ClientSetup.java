@@ -23,11 +23,5 @@ public class ClientSetup {
             // 49,5 px del modelo -> 7 bloques de alto y ~1 de ancho
             this.withScale(7.0F * 16.0F / 49.5F);
             this.shadowRadius = 1.2F;
-        }
-
-        @Override
-        public float getMotionAnimThreshold(CaterpillarEntity animatable) {
-            return 0.002F;
-        }
-    }
+        }    }
 }

@@ -3,7 +3,7 @@ loaderVersion="[47,)"
 license="All Rights Reserved"
 [[mods]]
 modId="caterpillarmod"
-version="1.0.0"
+version="1.1.0"
 displayName="Caterpillar Mod"
 description="Agrega la oruga."
 [[dependencies.caterpillarmod]]

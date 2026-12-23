@@ -27,7 +27,7 @@ public class CaterpillarMod {
     public static final RegistryObject<EntityType<CaterpillarEntity>> CATERPILLAR =
             ENTITIES.register("caterpillar", () -> EntityType.Builder
                     .of(CaterpillarEntity::new, MobCategory.MONSTER)
-                    .sized(1.0F, 1.0F)
+                    .sized(0.9F, 0.9F)
                     .clientTrackingRange(10)
                     .build("caterpillar"));
 
